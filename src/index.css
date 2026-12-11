@@ -6,15 +6,15 @@ html {
 :root {
   color-scheme: light dark;
 
-  --pattern: rgba(23, 23, 18, 0.13);
-  --background: #f4f2ed;
-  --surface: #ffffff;
-  --fill: #efede6;
-  --foreground: #171712;
-  --muted: #6f6b60;
+  --pattern: rgba(17, 17, 17, 0.22);
+  --background: #f5edda;
+  --surface: #f5edda;
+  --fill: #efe8d8;
+  --foreground: #111111;
+  --muted: #111111;
 
-  --inverted-bg: #171712;
-  --inverted-text: #f5f4ef;
+  --inverted-bg: #111111;
+  --inverted-text: #f5edda;
   --inverted-card: #262621;
 
   --yellow: #ffd928;
@@ -23,10 +23,42 @@ html {
   --blue: #4267e8;
 
   /* Accent colours used as text on neutral surfaces. */
-  --accent-strong-yellow: #8a6d00;
-  --accent-strong-pink: #c22a66;
-  --accent-strong-mint: #0b7a5c;
-  --accent-strong-blue: #3350d6;
+  --accent-strong-yellow: #111111;
+  --accent-strong-pink: #111111;
+  --accent-strong-mint: #111111;
+  --accent-strong-blue: #111111;
+
+  /* Surface colours per component. Light values are the original site
+     colours; the dark blocks below swap them for quiet neutrals. */
+  --hero-bg: var(--yellow);
+  --hero-text: #111111;
+  --hero-muted: #111111;
+  --project-card-bg: var(--yellow);
+  --card-text: #111111;
+  --card-muted: #111111;
+  --chip-bg: var(--background);
+  --chip-text: #111111;
+  --input-bg: var(--background);
+  --about-tag-bg: var(--mint);
+  --about-tag-text: #111111;
+  --learn-yellow-bg: var(--yellow);
+  --learn-pink-bg: var(--pink);
+  --learn-mint-bg: var(--mint);
+  --learn-blue-bg: var(--blue);
+  --lab-text: #111111;
+  --lab-mint-bg: var(--mint);
+  --lab-blue-bg: var(--blue);
+  --lab-pink-bg: var(--pink);
+  --lab-number-mint: #111111;
+  --lab-number-blue: #111111;
+  --lab-number-pink: #111111;
+  --contact-yellow-bg: var(--yellow);
+  --contact-pink-bg: var(--pink);
+  --contact-mint-bg: var(--mint);
+  --alert-success-bg: var(--mint);
+  --alert-success-text: #111111;
+  --alert-error-bg: var(--pink);
+  --alert-error-text: #111111;
 
   /* Text that sits on the bright accent colours below. */
   --on-accent: #111111;
@@ -64,6 +96,36 @@ html {
     --accent-strong-pink: #ff6aa9;
     --accent-strong-mint: #65e6c1;
     --accent-strong-blue: #8aa5ff;
+
+    --hero-bg: var(--surface);
+    --hero-text: var(--foreground);
+    --hero-muted: var(--muted);
+    --project-card-bg: var(--fill);
+    --card-text: var(--foreground);
+    --card-muted: var(--muted);
+    --chip-bg: var(--surface);
+    --chip-text: var(--foreground);
+    --input-bg: var(--fill);
+    --about-tag-bg: var(--fill);
+    --about-tag-text: var(--foreground);
+    --learn-yellow-bg: var(--fill);
+    --learn-pink-bg: var(--fill);
+    --learn-mint-bg: var(--fill);
+    --learn-blue-bg: var(--fill);
+    --lab-text: var(--inverted-text);
+    --lab-mint-bg: var(--inverted-card);
+    --lab-blue-bg: var(--inverted-card);
+    --lab-pink-bg: var(--inverted-card);
+    --lab-number-mint: var(--mint);
+    --lab-number-blue: #8aa5ff;
+    --lab-number-pink: var(--pink);
+    --contact-yellow-bg: var(--fill);
+    --contact-pink-bg: var(--fill);
+    --contact-mint-bg: var(--fill);
+    --alert-success-bg: var(--fill);
+    --alert-success-text: var(--accent-strong-mint);
+    --alert-error-bg: var(--fill);
+    --alert-error-text: var(--accent-strong-pink);
   }
 }
 
@@ -85,6 +147,36 @@ html {
   --accent-strong-pink: #ff6aa9;
   --accent-strong-mint: #65e6c1;
   --accent-strong-blue: #8aa5ff;
+
+  --hero-bg: var(--surface);
+  --hero-text: var(--foreground);
+  --hero-muted: var(--muted);
+  --project-card-bg: var(--fill);
+  --card-text: var(--foreground);
+  --card-muted: var(--muted);
+  --chip-bg: var(--surface);
+  --chip-text: var(--foreground);
+  --input-bg: var(--fill);
+  --about-tag-bg: var(--fill);
+  --about-tag-text: var(--foreground);
+  --learn-yellow-bg: var(--fill);
+  --learn-pink-bg: var(--fill);
+  --learn-mint-bg: var(--fill);
+  --learn-blue-bg: var(--fill);
+  --lab-text: var(--inverted-text);
+  --lab-mint-bg: var(--inverted-card);
+  --lab-blue-bg: var(--inverted-card);
+  --lab-pink-bg: var(--inverted-card);
+  --lab-number-mint: var(--mint);
+  --lab-number-blue: #8aa5ff;
+  --lab-number-pink: var(--pink);
+  --contact-yellow-bg: var(--fill);
+  --contact-pink-bg: var(--fill);
+  --contact-mint-bg: var(--fill);
+  --alert-success-bg: var(--fill);
+  --alert-success-text: var(--accent-strong-mint);
+  --alert-error-bg: var(--fill);
+  --alert-error-text: var(--accent-strong-pink);
 }
 
 :root[data-theme='light'] {

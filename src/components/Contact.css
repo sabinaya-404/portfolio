@@ -36,7 +36,7 @@
   width: 100%;
   padding: 16px;
   border: var(--border);
-  background: var(--fill);
+  background: var(--input-bg);
   color: var(--foreground);
   font: inherit;
   font-size: 16px;
@@ -95,8 +95,8 @@
   margin: 0;
   padding: 15px;
   border: var(--border);
-  background: var(--fill);
-  color: var(--accent-strong-mint);
+  background: var(--alert-success-bg);
+  color: var(--alert-success-text);
   font-weight: 700;
 }
 
@@ -139,10 +139,16 @@
   outline-offset: 4px;
 }
 
-.contact-github,
-.contact-email,
+.contact-github {
+  background: var(--contact-yellow-bg);
+}
+
+.contact-email {
+  background: var(--contact-pink-bg);
+}
+
 .contact-instagram {
-  background: var(--fill);
+  background: var(--contact-mint-bg);
 }
 
 button.contact-link {
@@ -176,8 +182,8 @@ button.contact-link {
   margin: 0;
   padding: 15px;
   border: var(--border);
-  background: var(--fill);
-  color: var(--accent-strong-pink);
+  background: var(--alert-error-bg);
+  color: var(--alert-error-text);
   font-weight: 700;
 }
 .contact-honeypot {

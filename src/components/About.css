@@ -18,8 +18,8 @@
 .about-tags span {
   padding: 10px 14px;
   border: var(--border);
-  background: var(--fill);
-  color: var(--foreground);
+  background: var(--about-tag-bg);
+  color: var(--about-tag-text);
   font-size: 12px;
   font-weight: 900;
 }

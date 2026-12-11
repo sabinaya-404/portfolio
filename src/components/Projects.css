@@ -14,8 +14,8 @@
   padding: 28px;
   border: var(--border);
   box-shadow: var(--shadow);
-  background: var(--fill);
-  color: var(--foreground);
+  background: var(--project-card-bg);
+  color: var(--card-text);
 }
 .project-top {
   display: flex;
@@ -50,7 +50,7 @@
 .project-card .project-description {
   max-width: 650px;
   margin: 0 0 18px;
-  color: var(--muted);
+  color: var(--card-muted);
   font-size: 16px;
   line-height: 1.5;
 }
@@ -63,8 +63,8 @@
 .project-tags span {
   padding: 5px 10px;
   border: 2px solid var(--ink);
-  background: var(--surface);
-  color: var(--foreground);
+  background: var(--chip-bg);
+  color: var(--chip-text);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.5px;
@@ -98,8 +98,8 @@
   display: inline-block;
   padding: 10px 16px;
   border: 2px dashed var(--ink);
-  background: var(--surface);
-  color: var(--foreground);
+  background: var(--chip-bg);
+  color: var(--chip-text);
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 0.5px;

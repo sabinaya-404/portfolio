@@ -10,7 +10,6 @@
 .section-intro {
   max-width: 650px;
   margin: 0;
-  opacity: 0.78;
   font-size: 20px;
   line-height: 1.5;
   font-weight: 600;
@@ -27,8 +26,7 @@
   padding: 25px;
   border: var(--border);
   box-shadow: var(--shadow);
-  background: var(--inverted-card);
-  color: var(--inverted-text);
+  color: var(--lab-text);
 }
 
 .lab-number {
@@ -46,22 +44,33 @@
 
 .lab-card > p:last-child {
   margin: 0;
-  opacity: 0.78;
   font-size: 16px;
   line-height: 1.5;
   font-weight: 600;
 }
 
+.lab-mint {
+  background: var(--lab-mint-bg);
+}
+
 .lab-mint .lab-number {
-  color: var(--mint);
+  color: var(--lab-number-mint);
+}
+
+.lab-blue {
+  background: var(--lab-blue-bg);
 }
 
 .lab-blue .lab-number {
-  color: #8aa5ff;
+  color: var(--lab-number-blue);
+}
+
+.lab-pink {
+  background: var(--lab-pink-bg);
 }
 
 .lab-pink .lab-number {
-  color: var(--pink);
+  color: var(--lab-number-pink);
 }
 
 @media (max-width: 700px) {
