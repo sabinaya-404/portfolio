@@ -14,7 +14,8 @@ function Hero() {
         <h1>SABINAYA</h1>
         <p className="hero-description">
           I poke at things until I understand why they work. Sometimes they stop
-          working first＞﹏＜
+          working first＞﹏＜ I build across web, Android customization, desktop
+          and systems — learning by making things, not just reading about them.
         </p>
         <div className="hero-actions">
           <a href="#projects" className="button button-dark">
@@ -42,13 +43,13 @@ function Hero() {
               <span className="prompt">$</span>
               <span className="cmd">whoami</span>
             </div>
-            <p className="output">&gt; student, developer, tinkerer</p>
+            <p className="output">&gt; developer, tinkerer, still learning</p>
             <div className="terminal-line">
               <span className="prompt">$</span>
               <span className="cmd">cat focus.txt</span>
             </div>
             <p className="output">
-              &gt; Web, Linux &amp; Android internals
+              &gt; Web · Android modding · Desktop &amp; systems
             </p>
             <div className="terminal-line">
               <span className="prompt">$</span>
@@ -68,7 +69,7 @@ function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
       >
-        STUDENT · DEVELOPER · TINKERER
+        DEVELOPER · TINKERER · STILL LEARNING
       </motion.div>
     </section>
   );

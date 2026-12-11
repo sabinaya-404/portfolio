@@ -5,21 +5,23 @@ function About() {
       <p className="section-label">01 / ABOUT</p>
       <h2>WHY I LIKE BUILDING THINGS</h2>
       <p className="about-text">
-        I'm a student learning web development by building things, breaking
-        them, and figuring out why they broke instead of just memorizing how
-        they work.
+        I'm a developer who learns by building things, breaking them, and
+        figuring out why they broke instead of just memorizing how they work.
+        I work across web development, Android customization, desktop apps,
+        and systems tinkering.
       </p>
       <p className="about-text">
-        {" "}
-        Outside of web development, I'm interested in Android, Linux, and
-        reverse engineering. If something can be tinkered with, I'll probably
-        spend my day tinkering with it.
+        Most of my projects start as "I wonder how that works" — an LSPosed
+        module, a local music server, a Windows dock in C++. To be honest, I'm
+        still learning a lot of this as I go, and I don't pretend otherwise.
+        The projects below are exactly that: things I'm trying to make work,
+        tested as I build them.
       </p>
       <div className="about-tags">
         <span>WEB DEVELOPMENT</span>
-        <span>LINUX</span>
-        <span>ANDROID</span>
-        <span>REVERSE ENGINEERING</span>
+        <span>ANDROID CUSTOMIZATION</span>
+        <span>DESKTOP &amp; SYSTEMS</span>
+        <span>PYTHON &amp; SCRIPTING</span>
       </div>
     </section>
   );
