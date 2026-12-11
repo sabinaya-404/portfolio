@@ -14,18 +14,14 @@ function ProjectCard({ project }) {
         ))}
       </div>
       <div className="project-bottom">
-        {project.url ? (
-          <a
-            href={project.url}
-            className="project-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            VIEW ON GITHUB
-          </a>
-        ) : (
-          <span className="project-private">{project.privateNote}</span>
-        )}
+        <a
+          href={project.url}
+          className="project-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          VIEW ON GITHUB
+        </a>
       </div>
     </article>
   )

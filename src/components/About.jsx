@@ -12,7 +12,7 @@ function About() {
       </p>
       <p className="about-text">
         Most of my projects start as "I wonder how that works" — an LSPosed
-        module, a local music server, a Windows dock in C++. To be honest, I'm
+        module, a local music server, a Linux system monitor in C. To be honest, I'm
         still learning a lot of this as I go, and I don't pretend otherwise.
         The projects below are exactly that: things I'm trying to make work,
         tested as I build them.

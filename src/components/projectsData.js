@@ -21,17 +21,6 @@ const projects = [
   },
   {
     id: '03',
-    title: 'WINDOCK',
-    category: 'DESKTOP / WINDOWS',
-    status: 'PRE-ALPHA',
-    description:
-      'macOS-style dock for Windows in native C++17. Pre-alpha — native desktop development is new territory I am learning.',
-    tags: ['C++17', 'WIN32', 'DIRECT2D', 'CMAKE'],
-    url: null,
-    privateNote: 'PRIVATE REPO — NOT PUBLISHED',
-  },
-  {
-    id: '04',
     title: 'PORTFOLIO MANAGEMENT SYSTEM',
     category: 'WEB / DATABASE',
     status: 'COLLEGE PROJECT',
@@ -41,7 +30,7 @@ const projects = [
     url: 'https://github.com/sabinaya-404/portfolio-management-system',
   },
   {
-    id: '05',
+    id: '04',
     title: 'LINUX SYSTEM DASHBOARD',
     category: 'SYSTEMS / C',
     status: 'IN PROGRESS',
@@ -51,7 +40,7 @@ const projects = [
     url: 'https://github.com/sabinaya-404/Linux_System_Dashboard',
   },
   {
-    id: '06',
+    id: '05',
     title: 'TINYSYS',
     category: 'SCRIPTING / WINDOWS',
     status: 'WORKING SCRIPT',
