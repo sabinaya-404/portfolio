@@ -30,7 +30,7 @@ function About() {
         </div>
         <div className="about-fact">
           <dt>CURRENTLY LEARNING</dt>
-          <dd>Java · C · C++</dd>
+          <dd>Java · C</dd>
         </div>
         <div className="about-fact">
           <dt>GITHUB</dt>

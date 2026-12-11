@@ -1,14 +1,6 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
-const TICKER_ITEMS = [
-  'BUILDING SOFTWARE',
-  'EXPLORING SYSTEMS',
-  'WEB · ANDROID CUSTOMIZATION · DESKTOP & SYSTEMS',
-  'STILL LEARNING',
-  'GITHUB · SABINAYA-404',
-]
-
 const THEME_OPTIONS = [
   { value: 'light', label: 'Light' },
   { value: 'dark', label: 'Dark' },
@@ -117,13 +109,6 @@ function Navbar() {
         </button>
       </div>
     </nav>
-      <div className="ticker" aria-hidden="true">
-        <div className="ticker-track">
-          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((item, index) => (
-            <span key={index}>{item} ◆</span>
-          ))}
-        </div>
-      </div>
     </header>
   )
 }

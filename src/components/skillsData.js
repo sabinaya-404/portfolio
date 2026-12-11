@@ -7,7 +7,6 @@ const skillsPanels = [
       { label: 'JAVASCRIPT', active: true },
       { label: 'JAVA', active: false },
       { label: 'C', active: false },
-      { label: 'POWERSHELL', active: false },
     ],
   },
   {
@@ -35,17 +34,6 @@ const skillsPanels = [
   },
   {
     id: '04',
-    title: 'DESKTOP & SYSTEMS',
-    chips: [
-      { label: 'C++', active: false },
-      { label: 'WIN32 API', active: false },
-      { label: 'DIRECT2D', active: false },
-      { label: 'CMAKE', active: false },
-      { label: 'NINJA', active: false },
-    ],
-  },
-  {
-    id: '05',
     title: 'DEVELOPMENT TOOLS',
     chips: [
       { label: 'GIT', active: true },

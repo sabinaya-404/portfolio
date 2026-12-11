@@ -7,7 +7,7 @@
 }
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .skills-panel {
@@ -39,11 +39,6 @@
 .chip-active {
   background: var(--yellow);
   color: var(--on-accent);
-}
-@media (max-width: 1000px) {
-  .skills-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 @media (max-width: 640px) {
   .skills-grid {
