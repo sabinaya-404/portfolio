@@ -38,7 +38,7 @@ nav {
 }
 .nav-links a.active {
   background: var(--yellow);
-  color: #111111;
+  color: var(--on-accent);
   border: 2px solid var(--foreground);
   box-shadow: 2px 2px 0 var(--foreground);
 }
@@ -61,7 +61,7 @@ nav {
     padding: 18px 12px;
     border: var(--border);
     background: var(--pink);
-    color: var(--foreground);
+    color: var(--on-accent);
     box-shadow: 3px 3px 0 var(--foreground);
     font: inherit;
     font-size: 12px;

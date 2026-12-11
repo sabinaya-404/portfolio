@@ -4,6 +4,8 @@ html {
 }
 
 :root {
+  color-scheme: light dark;
+
   --pattern: rgba(17, 17, 17, 0.22);
   --background: #f5edda;
   --surface: #f5edda;
@@ -17,8 +19,30 @@ html {
   --mint: #65e6c1;
   --blue: #4267e8;
 
+  /* Text that sits on the bright accent colours below. */
+  --on-accent: #111111;
+  /* The hero terminal window is always a dark box, in both schemes. */
+  --terminal-bg: #141414;
+  --terminal-text: #f5edda;
+
   --border: 3px solid var(--foreground);
   --shadow: 6px 6px 0 var(--foreground);
+}
+
+/* Dark mode follows the operating system setting. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --pattern: rgba(245, 237, 218, 0.16);
+    --background: #171410;
+    --surface: #23201a;
+    --foreground: #f5edda;
+
+    /* Inverted sections (Lab, Footer) stay dark in both schemes. */
+    --inverted-bg: #100d09;
+    --inverted-text: #f5edda;
+  }
 }
 
 * {
@@ -76,7 +100,7 @@ body {
   top: -40px;
   left: 0;
   background: var(--yellow);
-  color: var(--foreground);
+  color: var(--on-accent);
   padding: 8px;
   z-index: 100;
   transition: top 0.3s;

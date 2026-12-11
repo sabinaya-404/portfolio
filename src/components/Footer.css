@@ -50,7 +50,7 @@
     border: var(--border);
     box-shadow: var(--shadow);
     background: var(--yellow);
-    color: var(--foreground);
+    color: var(--on-accent);
     font: inherit;
     font-size: 13px;
     font-weight: 900;

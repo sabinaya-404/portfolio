@@ -11,6 +11,7 @@
   padding: 25px;
   border: var(--border);
   box-shadow: var(--shadow);
+  color: var(--on-accent);
 }
 
 .learning-card span {

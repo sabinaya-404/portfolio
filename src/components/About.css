@@ -18,6 +18,7 @@
   padding: 10px 14px;
   border: var(--border);
   background: var(--mint);
+  color: var(--on-accent);
   font-size: 12px;
   font-weight: 900;
 }
