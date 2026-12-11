@@ -190,7 +190,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, sans-serif;
+  font-family: 'Space Grotesk', Arial, sans-serif;
 
   background-image: radial-gradient(
     var(--pattern) 1px,
@@ -208,12 +208,31 @@ body {
   background: var(--surface);
 }
 
+.hero h1,
+.content-section h2,
+.project-card h3,
+.learning-card h3,
+.lab-card h3,
+.footer-main h2 {
+  font-family: 'Archivo Black', Arial, sans-serif;
+  font-weight: 400;
+}
+
 .section-label {
   margin: 0 0 20px;
   color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 2px;
+}
+
+.hero-label,
+.project-card .project-number,
+.project-card .project-status,
+.project-card .project-category,
+.project-tags span {
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .content-section h2 {

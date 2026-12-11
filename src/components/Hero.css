@@ -146,7 +146,7 @@
   transform: translate(-50%, -50%);
   box-shadow: var(--shadow);
   z-index: 2;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .window-bar {
@@ -269,8 +269,8 @@
   }
 
   .hero h1 {
-    font-size: clamp(56px, 18vw, 100px);
-    letter-spacing: -3px;
+    font-size: clamp(38px, 12vw, 100px);
+    letter-spacing: -2px;
   }
 
   .hero-description {
