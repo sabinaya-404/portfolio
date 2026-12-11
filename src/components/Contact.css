@@ -1,6 +1,7 @@
 .contact-text {
   max-width: 700px;
   margin: 0 0 35px;
+  color: var(--muted);
   font-size: 20px;
   line-height: 1.6;
 }
@@ -35,7 +36,7 @@
   width: 100%;
   padding: 16px;
   border: var(--border);
-  background: var(--background);
+  background: var(--fill);
   color: var(--foreground);
   font: inherit;
   font-size: 16px;
@@ -94,8 +95,8 @@
   margin: 0;
   padding: 15px;
   border: var(--border);
-  background: var(--mint);
-  color: var(--on-accent);
+  background: var(--fill);
+  color: var(--accent-strong-mint);
   font-weight: 700;
 }
 
@@ -120,7 +121,8 @@
   padding: 20px;
   border: var(--border);
   box-shadow: var(--shadow);
-  color: var(--on-accent);
+  background: var(--fill);
+  color: var(--foreground);
   font-size: 15px;
   font-weight: 900;
   text-decoration: none;
@@ -137,16 +139,10 @@
   outline-offset: 4px;
 }
 
-.contact-github {
-  background: var(--yellow);
-}
-
-.contact-email {
-  background: var(--pink);
-}
-
+.contact-github,
+.contact-email,
 .contact-instagram {
-  background: var(--mint);
+  background: var(--fill);
 }
 
 button.contact-link {
@@ -158,6 +154,7 @@ button.contact-link {
 
 .contact-email.copied {
   background: var(--mint);
+  color: var(--on-accent);
   transform: translate(2px, 2px);
   box-shadow: 2px 2px 0 var(--ink);
 }
@@ -179,8 +176,8 @@ button.contact-link {
   margin: 0;
   padding: 15px;
   border: var(--border);
-  background: var(--pink);
-  color: var(--on-accent);
+  background: var(--fill);
+  color: var(--accent-strong-pink);
   font-weight: 700;
 }
 .contact-honeypot {

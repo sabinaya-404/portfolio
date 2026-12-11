@@ -6,18 +6,27 @@ html {
 :root {
   color-scheme: light dark;
 
-  --pattern: rgba(17, 17, 17, 0.22);
-  --background: #f5edda;
-  --surface: #f5edda;
-  --foreground: #111111;
+  --pattern: rgba(23, 23, 18, 0.13);
+  --background: #f4f2ed;
+  --surface: #ffffff;
+  --fill: #efede6;
+  --foreground: #171712;
+  --muted: #6f6b60;
 
-  --inverted-bg: #111111;
-  --inverted-text: #f5edda;
+  --inverted-bg: #171712;
+  --inverted-text: #f5f4ef;
+  --inverted-card: #262621;
 
   --yellow: #ffd928;
   --pink: #ff4f9a;
   --mint: #65e6c1;
   --blue: #4267e8;
+
+  /* Accent colours used as text on neutral surfaces. */
+  --accent-strong-yellow: #8a6d00;
+  --accent-strong-pink: #c22a66;
+  --accent-strong-mint: #0b7a5c;
+  --accent-strong-blue: #3350d6;
 
   /* Text that sits on the bright accent colours below. */
   --on-accent: #111111;
@@ -38,14 +47,22 @@ html {
   :root {
     color-scheme: dark;
 
-    --pattern: rgba(245, 237, 218, 0.16);
-    --background: #15120e;
-    --surface: #282219;
-    --foreground: #f5edda;
+    --pattern: rgba(244, 243, 239, 0.09);
+    --background: #0b0b0d;
+    --surface: #1d1d20;
+    --fill: #2a2a2e;
+    --foreground: #f4f3ef;
+    --muted: #a8a69e;
 
     /* Inverted sections (Lab, Footer) stay dark in both schemes. */
-    --inverted-bg: #100d09;
-    --inverted-text: #f5edda;
+    --inverted-bg: #000000;
+    --inverted-text: #f4f3ef;
+    --inverted-card: #1d1d20;
+
+    --accent-strong-yellow: #ffd928;
+    --accent-strong-pink: #ff6aa9;
+    --accent-strong-mint: #65e6c1;
+    --accent-strong-blue: #8aa5ff;
   }
 }
 
@@ -76,6 +93,7 @@ body {
 
 .section-label {
   margin: 0 0 20px;
+  color: var(--muted);
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 2px;

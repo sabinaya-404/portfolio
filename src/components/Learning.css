@@ -11,7 +11,8 @@
   padding: 25px;
   border: var(--border);
   box-shadow: var(--shadow);
-  color: var(--on-accent);
+  background: var(--fill);
+  color: var(--foreground);
 }
 
 .learning-card span {
@@ -27,25 +28,26 @@
 
 .learning-card p {
   margin: 0;
+  color: var(--muted);
   font-size: 16px;
   line-height: 1.5;
   font-weight: 600;
 }
 
-.learning-yellow {
-  background: var(--yellow);
+.learning-yellow span {
+  color: var(--accent-strong-yellow);
 }
 
-.learning-pink {
-  background: var(--pink);
+.learning-pink span {
+  color: var(--accent-strong-pink);
 }
 
-.learning-mint {
-  background: var(--mint);
+.learning-mint span {
+  color: var(--accent-strong-mint);
 }
 
-.learning-blue {
-  background: var(--blue);
+.learning-blue span {
+  color: var(--accent-strong-blue);
 }
 
 @media (max-width: 700px) {

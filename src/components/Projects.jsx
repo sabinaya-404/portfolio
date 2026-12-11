@@ -8,8 +8,7 @@ function Projects() {
       <p className="section-label">02 / PROJECTS</p>
       <h2>THINGS I'M TRYING TO MAKE WORK</h2>
       <p className="projects-intro">
-        Stuff I'm building and figuring out as I go. Some of it works, some of
-        it mostly works, and I'm still learning a lot of it — that's the point.
+        Things I am building while learning. Some works, some mostly works.
       </p>
       <div className="projects-list">
         {projects.map((project) => (

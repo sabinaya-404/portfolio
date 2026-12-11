@@ -1,6 +1,7 @@
 .about-text {
   max-width: 800px;
   margin: 0 0 25px;
+  color: var(--muted);
   font-size: 20px;
   font-weight: 500;
   line-height: 1.6;
@@ -17,8 +18,8 @@
 .about-tags span {
   padding: 10px 14px;
   border: var(--border);
-  background: var(--mint);
-  color: var(--on-accent);
+  background: var(--fill);
+  color: var(--foreground);
   font-size: 12px;
   font-weight: 900;
 }

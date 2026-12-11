@@ -4,8 +4,7 @@
   padding: 60px 40px;
   border: var(--border);
   box-shadow: var(--shadow);
-  background: var(--yellow);
-  color: var(--on-accent);
+  background: var(--surface);
   overflow: hidden;
 }
 .hero-content {
@@ -15,6 +14,7 @@
 }
 .hero-label {
   margin: 0;
+  color: var(--muted);
   font-size: 14px;
   font-weight: 800;
   letter-spacing: 2px;
@@ -30,7 +30,8 @@
 .hero-description {
   max-width: 600px;
   margin: 0;
-  font-size: 22px;
+  color: var(--muted);
+  font-size: 20px;
   font-weight: 600;
 }
 
@@ -40,6 +41,7 @@
   padding: 10px 16px;
   border: var(--border);
   background: var(--pink);
+  color: var(--on-accent);
   font-size: 13px;
   font-weight: 800;
 }
