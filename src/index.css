@@ -21,12 +21,16 @@ html {
 
   /* Text that sits on the bright accent colours below. */
   --on-accent: #111111;
+  /* Borders and hard shadows stay black in both schemes: they are the
+     neo-brutalist signature, and must not flip with the text colour. */
+  --ink: #111111;
+  --paper: #f5edda;
   /* The hero terminal window is always a dark box, in both schemes. */
   --terminal-bg: #141414;
   --terminal-text: #f5edda;
 
-  --border: 3px solid var(--foreground);
-  --shadow: 6px 6px 0 var(--foreground);
+  --border: 3px solid var(--ink);
+  --shadow: 6px 6px 0 var(--ink);
 }
 
 /* Dark mode follows the operating system setting. */
@@ -35,8 +39,8 @@ html {
     color-scheme: dark;
 
     --pattern: rgba(245, 237, 218, 0.16);
-    --background: #171410;
-    --surface: #23201a;
+    --background: #15120e;
+    --surface: #282219;
     --foreground: #f5edda;
 
     /* Inverted sections (Lab, Footer) stay dark in both schemes. */

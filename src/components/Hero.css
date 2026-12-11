@@ -58,13 +58,13 @@
   text-decoration: none;
   font-weight: 800;
   border: var(--border);
-  box-shadow: 4px 4px 0 var(--foreground);
+  box-shadow: 4px 4px 0 var(--ink);
   border-radius: 0;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .button-dark {
-  background: var(--foreground);
-  color: var(--background);
+  background: var(--ink);
+  color: var(--paper);
 }
 
 .button-pink {
@@ -74,7 +74,7 @@
 
 .button:hover {
   transform: translate(3px, 3px);
-  box-shadow: 1px 1px 0 var(--foreground);
+  box-shadow: 1px 1px 0 var(--ink);
 }
 .button:focus-visible {
   outline: 3px solid var(--blue);
@@ -163,7 +163,7 @@
 .window-dots span {
   width: 10px;
   height: 10px;
-  border: 1.5px solid var(--foreground);
+  border: 1.5px solid var(--ink);
   border-radius: 50%;
   background: var(--pink);
 }

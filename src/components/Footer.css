@@ -61,7 +61,7 @@
 
 .scroll-top:hover {
     transform: translate(4px, 4px);
-    box-shadow: 2px 2px 0 var(--foreground);
+    box-shadow: 2px 2px 0 var(--ink);
 }
 
 .scroll-top:focus-visible {

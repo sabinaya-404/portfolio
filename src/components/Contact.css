@@ -77,7 +77,7 @@
 
 .contact-submit:hover {
   transform: translate(4px, 4px);
-  box-shadow: 2px 2px 0 var(--foreground);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 
 .contact-submit:focus-visible {
@@ -129,7 +129,7 @@
 
 .contact-link:hover {
   transform: translate(4px, 4px);
-  box-shadow: 2px 2px 0 var(--foreground);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 
 .contact-link:focus-visible {
@@ -159,7 +159,7 @@ button.contact-link {
 .contact-email.copied {
   background: var(--mint);
   transform: translate(2px, 2px);
-  box-shadow: 2px 2px 0 var(--foreground);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 
 @media (max-width: 700px) {

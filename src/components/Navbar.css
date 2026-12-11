@@ -39,8 +39,8 @@ nav {
 .nav-links a.active {
   background: var(--yellow);
   color: var(--on-accent);
-  border: 2px solid var(--foreground);
-  box-shadow: 2px 2px 0 var(--foreground);
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
 }
 .menu-toggle {
   display: none;
@@ -62,7 +62,7 @@ nav {
     border: var(--border);
     background: var(--pink);
     color: var(--on-accent);
-    box-shadow: 3px 3px 0 var(--foreground);
+    box-shadow: 3px 3px 0 var(--ink);
     font: inherit;
     font-size: 12px;
     font-weight: 900;
