@@ -30,6 +30,9 @@ function Hero() {
         <div className="visual-circle"></div>
         <div className="visual-square"></div>
         <div className="visual-window">
+          <span className="terminal-stamp" aria-hidden="true">
+            STILL<br />LEARNING
+          </span>
           <div className="window-bar">
             <div className="window-dots" aria-hidden="true">
               <span></span>

@@ -23,6 +23,28 @@ function About() {
         <span>DESKTOP &amp; SYSTEMS</span>
         <span>PYTHON &amp; SCRIPTING</span>
       </div>
+      <dl className="about-facts">
+        <div className="about-fact">
+          <dt>FOCUS</dt>
+          <dd>Web · Android customization · Desktop &amp; systems</dd>
+        </div>
+        <div className="about-fact">
+          <dt>CURRENTLY LEARNING</dt>
+          <dd>Java · C · C++</dd>
+        </div>
+        <div className="about-fact">
+          <dt>GITHUB</dt>
+          <dd>
+            <a
+              href="https://github.com/sabinaya-404"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @sabinaya-404 ↗
+            </a>
+          </dd>
+        </div>
+      </dl>
     </section>
   );
 }

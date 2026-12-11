@@ -5,7 +5,7 @@ import About from './components/About'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
 import Lab from './components/Lab'
-import Learning from './components/Learning'
+import Skills from './components/Skills'
 function App() {
   return (
     <>
@@ -17,8 +17,8 @@ function App() {
       <About />
       {/* Projects section */}
       <Projects />
-      {/*Learning section*/}
-      <Learning />
+      {/*Skills section*/}
+      <Skills />
       {/*Lab section*/}
       <Lab />
       {/* Contact section */}

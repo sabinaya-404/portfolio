@@ -1,0 +1,56 @@
+.skills-intro {
+  max-width: 700px;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.skills-panel {
+  padding: 24px;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  background: var(--fill);
+  color: var(--foreground);
+}
+.skills-panel h3 {
+  margin: 0 0 18px;
+  font-size: 19px;
+  line-height: 1.15;
+}
+.skills-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  padding: 6px 11px;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+.chip-active {
+  background: var(--yellow);
+  color: var(--on-accent);
+}
+@media (max-width: 1000px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .skills-panel {
+    padding: 20px;
+  }
+}

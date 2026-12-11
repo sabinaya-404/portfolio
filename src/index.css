@@ -211,7 +211,7 @@ body {
 .hero h1,
 .content-section h2,
 .project-card h3,
-.learning-card h3,
+.skills-panel h3,
 .lab-card h3,
 .footer-main h2 {
   font-family: 'Archivo Black', Arial, sans-serif;
@@ -233,6 +233,27 @@ body {
 .project-card .project-category,
 .project-tags span {
   font-family: 'JetBrains Mono', monospace;
+}
+
+/* Small accent tick overlapping the top-left corner of boxed cards. */
+.project-card,
+.skills-panel,
+.lab-card {
+  position: relative;
+}
+.project-card::before,
+.skills-panel::before,
+.lab-card::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  z-index: 2;
+  width: 20px;
+  height: 20px;
+  border-top: 5px solid var(--pink);
+  border-left: 5px solid var(--pink);
+  pointer-events: none;
 }
 
 .content-section h2 {

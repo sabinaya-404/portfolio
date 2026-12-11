@@ -1,6 +1,14 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
+const TICKER_ITEMS = [
+  'BUILDING SOFTWARE',
+  'EXPLORING SYSTEMS',
+  'WEB · ANDROID CUSTOMIZATION · DESKTOP & SYSTEMS',
+  'STILL LEARNING',
+  'GITHUB · SABINAYA-404',
+]
+
 const THEME_OPTIONS = [
   { value: 'light', label: 'Light' },
   { value: 'dark', label: 'Dark' },
@@ -26,7 +34,7 @@ function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['hero', 'about', 'projects', 'learning', 'lab', 'contact']
+      const sections = ['hero', 'about', 'projects', 'skills', 'lab', 'contact']
 
       for (const id of sections) {
         const el = document.getElementById(id)
@@ -51,6 +59,7 @@ function Navbar() {
   }, [])
 
   return (
+    <header className="site-header">
     <nav>
       <a href="/" className="nav-brand">SABINAYA</a>
 
@@ -108,6 +117,14 @@ function Navbar() {
         </button>
       </div>
     </nav>
+      <div className="ticker" aria-hidden="true">
+        <div className="ticker-track">
+          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((item, index) => (
+            <span key={index}>{item} ◆</span>
+          ))}
+        </div>
+      </div>
+    </header>
   )
 }
 

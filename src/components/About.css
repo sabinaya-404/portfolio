@@ -15,6 +15,48 @@
   gap: 10px;
   margin-top: 35px;
 }
+.about-facts {
+  margin: 38px 0 0;
+}
+.about-fact {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 32px;
+  padding: 13px 0;
+  border-top: 2px solid var(--ink);
+}
+.about-fact:last-child {
+  border-bottom: 2px solid var(--ink);
+}
+.about-fact dt {
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.about-fact dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+.about-fact dd a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--pink);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .about-fact {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .about-fact dd {
+    text-align: left;
+  }
+}
 .about-tags span {
   padding: 10px 14px;
   border: var(--border);
