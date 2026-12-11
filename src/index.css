@@ -42,9 +42,10 @@ html {
   --shadow: 6px 6px 0 var(--ink);
 }
 
-/* Dark mode follows the operating system setting. */
+/* Dark tokens: applied when following a dark system setting, or when
+   dark is chosen explicitly with the navbar switch. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     color-scheme: dark;
 
     --pattern: rgba(244, 243, 239, 0.09);
@@ -64,6 +65,30 @@ html {
     --accent-strong-mint: #65e6c1;
     --accent-strong-blue: #8aa5ff;
   }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --pattern: rgba(244, 243, 239, 0.09);
+  --background: #0b0b0d;
+  --surface: #1d1d20;
+  --fill: #2a2a2e;
+  --foreground: #f4f3ef;
+  --muted: #a8a69e;
+
+  --inverted-bg: #000000;
+  --inverted-text: #f4f3ef;
+  --inverted-card: #1d1d20;
+
+  --accent-strong-yellow: #ffd928;
+  --accent-strong-pink: #ff6aa9;
+  --accent-strong-mint: #65e6c1;
+  --accent-strong-blue: #8aa5ff;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 
 * {

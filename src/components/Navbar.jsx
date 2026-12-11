@@ -1,9 +1,28 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
+const THEME_OPTIONS = [
+  { value: 'light', label: 'Light' },
+  { value: 'dark', label: 'Dark' },
+  { value: 'system', label: 'System', title: 'Follow system' },
+]
+
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('')
+  const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('theme')
+    return saved === 'light' || saved === 'dark' ? saved : 'system'
+  })
+
+  useEffect(() => {
+    localStorage.setItem('theme', theme)
+    if (theme === 'system') {
+      delete document.documentElement.dataset.theme
+    } else {
+      document.documentElement.dataset.theme = theme
+    }
+  }, [theme])
 
   useEffect(() => {
     const handleScroll = () => {
@@ -60,6 +79,23 @@ function Navbar() {
           >
             Contact
           </a>
+        </div>
+
+        <div className="theme-switch" role="radiogroup" aria-label="Colour theme">
+          {THEME_OPTIONS.map((option) => (
+            <button
+              key={option.value}
+              type="button"
+              role="radio"
+              aria-checked={theme === option.value}
+              aria-label={option.title || option.label}
+              title={option.title || option.label}
+              className={theme === option.value ? 'active' : ''}
+              onClick={() => setTheme(option.value)}
+            >
+              {option.label}
+            </button>
+          ))}
         </div>
 
         <button

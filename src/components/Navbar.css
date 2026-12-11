@@ -42,6 +42,34 @@ nav {
   border: 2px solid var(--ink);
   box-shadow: 2px 2px 0 var(--ink);
 }
+.theme-switch {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  border: var(--border);
+  background: var(--fill);
+}
+.theme-switch button {
+  padding: 5px 10px;
+  border: 2px solid transparent;
+  background: transparent;
+  color: var(--foreground);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.theme-switch button.active {
+  background: var(--yellow);
+  color: var(--on-accent);
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.theme-switch button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
 .menu-toggle {
   display: none;
 }
@@ -53,7 +81,12 @@ nav {
   }
 
   .nav-right {
-    gap: 12px;
+    gap: 10px;
+  }
+
+  .theme-switch button {
+    padding: 5px 7px;
+    font-size: 10px;
   }
 
   .menu-toggle {
