@@ -8,38 +8,48 @@
 .projects-list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
 }
 .project-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px 32px;
-  padding: 24px 28px;
+  padding: 28px;
   border: var(--border);
   box-shadow: var(--shadow);
   background: var(--fill);
   color: var(--foreground);
 }
-.project-main {
-  min-width: 0;
+.project-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+  margin-bottom: 14px;
 }
-.project-card .project-meta {
-  margin: 0 0 8px;
+.project-card .project-number,
+.project-card .project-status {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.project-card .project-status {
+  color: var(--muted);
+}
+.project-card .project-category {
+  margin: 0 0 10px;
   color: var(--muted);
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
 }
 .project-card h3 {
-  margin: 0 0 8px;
-  font-size: clamp(24px, 3.5vw, 36px);
-  line-height: 1.05;
-  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 0.95;
+  letter-spacing: -1px;
 }
 .project-card .project-description {
-  max-width: 620px;
-  margin: 0 0 16px;
+  max-width: 650px;
+  margin: 0 0 18px;
   color: var(--muted);
   font-size: 16px;
   line-height: 1.5;
@@ -48,6 +58,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  margin-bottom: 22px;
 }
 .project-tags span {
   padding: 5px 10px;
@@ -60,18 +71,7 @@
 }
 .project-bottom {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 12px;
-  flex-shrink: 0;
-}
-.project-card .project-status {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  white-space: nowrap;
+  justify-content: flex-end;
 }
 .project-link {
   display: inline-block;
@@ -103,25 +103,12 @@
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 0.5px;
-  white-space: nowrap;
 }
 @media (max-width: 700px) {
   .projects-list {
-    gap: 16px;
+    gap: 18px;
   }
   .project-card {
-    flex-direction: column;
-    align-items: stretch;
-    padding: 20px;
-  }
-  .project-bottom {
-    align-items: flex-start;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-  }
-  .project-card .project-status,
-  .project-card .project-private {
-    white-space: normal;
+    padding: 22px;
   }
 }

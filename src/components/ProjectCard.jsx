@@ -1,20 +1,19 @@
 function ProjectCard({ project }) {
   return (
     <article className="project-card">
-      <div className="project-main">
-        <p className="project-meta">
-          NO. {project.id} · {project.category}
-        </p>
-        <h3>{project.title}</h3>
-        <p className="project-description">{project.description}</p>
-        <div className="project-tags">
-          {project.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
-        </div>
+      <div className="project-top">
+        <p className="project-number">NO. {project.id}</p>
+        <p className="project-status">{project.status}</p>
+      </div>
+      <p className="project-category">{project.category}</p>
+      <h3>{project.title}</h3>
+      <p className="project-description">{project.description}</p>
+      <div className="project-tags">
+        {project.tags.map((tag) => (
+          <span key={tag}>{tag}</span>
+        ))}
       </div>
       <div className="project-bottom">
-        <p className="project-status">{project.status}</p>
         {project.url ? (
           <a
             href={project.url}
