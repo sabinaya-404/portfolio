@@ -16,4 +16,4 @@ But I guess its getting cluttered too, need to manage those too.
 
 ## 4. No empty space in project cards on big screens
 On laptop and tablet the project cards were just wide with nothing on the right side, big empty gap sitting there doing nothing. Bigger screen should not mean bigger empty box, brah.
-So on wide screens (1024px and up) the card splits in two: text and buttons on the left, a small "what it does" box with points on the right. On mobile it stays one column because the text wraps and fills the space itself anyway. No need to force the two-column thing everywhere.
+So on wide screens (1024px and up) a few points about what the project does sit right under the description, no separate box or anything. On mobile it stays one column because the text wraps and fills the space itself anyway. No need to force extra layout everywhere.
