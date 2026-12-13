@@ -13,15 +13,25 @@ function ProjectCard({ project }) {
           <span key={tag}>{tag}</span>
         ))}
       </div>
-      <div className="project-bottom">
+      <div className={`project-bottom${project.website ? ' has-actions' : ''}`}>
         <a
           href={project.url}
-          className="project-link"
+          className="project-link project-link-outline"
           target="_blank"
           rel="noopener noreferrer"
         >
           VIEW ON GITHUB
         </a>
+        {project.website && (
+          <a
+            href={project.website}
+            className="project-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            VISIT WEBSITE
+          </a>
+        )}
       </div>
     </article>
   )

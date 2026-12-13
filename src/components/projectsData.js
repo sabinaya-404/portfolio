@@ -18,6 +18,7 @@ const projects = [
       'Self-hosted Python server that streams your own music library to BitChord over your network. Original files only.',
     tags: ['PYTHON', 'HTTP', 'SELF-HOSTED'],
     url: 'https://github.com/sabinaya-404/bitchord-local-server',
+    website: 'https://bitaddon.pages.dev/',
   },
   {
     id: '03',
