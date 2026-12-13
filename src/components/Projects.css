@@ -117,4 +117,8 @@
     flex-direction: column;
     align-items: stretch;
   }
+  /* Longest title words (PORTFOLIO) overflow the card at the 32px floor. */
+  .project-card h3 {
+    font-size: clamp(20px, 6.5vw, 30px);
+  }
 }

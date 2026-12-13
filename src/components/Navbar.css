@@ -141,3 +141,16 @@ nav {
     border-bottom: 0;
   }
 }
+@media (max-width: 480px) {
+  .nav-brand {
+    font-size: 14px;
+  }
+  .theme-switch button {
+    padding: 5px 5px;
+    font-size: 9px;
+  }
+  .menu-toggle {
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+}

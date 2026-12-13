@@ -256,6 +256,23 @@
     opacity: 0;
   }
 }
+/* Below this width the absolutely-positioned visual overlaps the hero text,
+   so stack it under the content instead. The 700px block below refines it. */
+@media (max-width: 1250px) {
+  .hero-visual {
+    position: relative;
+    width: 100%;
+    height: 340px;
+    margin-top: 36px;
+  }
+}
+/* In the side-by-side layout the title glyphs (wider than their 650px box)
+   would run into the terminal window, so scale them down until the 160px cap. */
+@media (min-width: 1251px) {
+  .hero h1 {
+    font-size: clamp(72px, 9vw, 160px);
+  }
+}
 @media (max-width: 700px) {
   .hero {
     margin: 40px 12px;
