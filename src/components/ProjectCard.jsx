@@ -1,6 +1,19 @@
-function ProjectCard({ project }) {
+import { motion } from 'motion/react'
+import { inViewOnce } from './motionPresets'
+
+function ProjectCard({ project, index = 0 }) {
   return (
-    <article className="project-card">
+    <motion.article
+      className="project-card"
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={inViewOnce}
+      transition={{
+        duration: 0.55,
+        ease: [0.22, 1, 0.36, 1],
+        delay: Math.min(index * 0.06, 0.24),
+      }}
+    >
       <div className="project-top">
         <p className="project-number">NO. {project.id}</p>
         <p className="project-status">{project.status}</p>
@@ -40,7 +53,7 @@ function ProjectCard({ project }) {
           </a>
         )}
       </div>
-    </article>
+    </motion.article>
   )
 }
 

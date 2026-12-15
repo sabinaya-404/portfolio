@@ -1,32 +1,42 @@
 import "./Hero.css";
 import { motion } from "motion/react";
+import { staggerContainer, fadeUpItem } from "./motionPresets";
 
 function Hero() {
   return (
     <section className="hero">
       <motion.div
         className="hero-content"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
+        variants={staggerContainer}
+        initial="hidden"
+        animate="show"
       >
-        <span className="hero-label">YOO, I'M</span>
-        <h1>SABINAYA</h1>
-        <p className="hero-description">
+        <motion.span className="hero-label" variants={fadeUpItem}>
+          YOO, I'M
+        </motion.span>
+        <motion.h1 variants={fadeUpItem}>SABINAYA</motion.h1>
+        <motion.p className="hero-description" variants={fadeUpItem}>
           I poke at things until I understand why they work. Sometimes they stop
           working first＞﹏＜ I build across web, Android customization, desktop
           and systems — learning by making things, not just reading about them.
-        </p>
-        <div className="hero-actions">
+        </motion.p>
+        <motion.div className="hero-actions" variants={fadeUpItem}>
           <a href="#projects" className="button button-dark">
             VIEW MY WORK{" "}
           </a>
           <a href="#contact" className="button button-pink">
             CONTACT ME
           </a>
-        </div>
+        </motion.div>
       </motion.div>
-      <div className="hero-visual">
+      {/* Opacity only here: .visual-window is centred with a CSS translate,
+          which a Motion y transform would overwrite. */}
+      <motion.div
+        className="hero-visual"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.8, delay: 0.15, ease: "easeOut" }}
+      >
         <div className="visual-circle"></div>
         <div className="visual-square"></div>
         <div className="visual-window">
@@ -65,12 +75,12 @@ function Hero() {
             </div>
           </div>
         </div>
-      </div>
+      </motion.div>
       <motion.div
         className="hero-tag"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+        transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1], delay: 0.35 }}
       >
         DEVELOPER · TINKERER · STILL LEARNING
       </motion.div>

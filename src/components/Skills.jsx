@@ -1,19 +1,34 @@
+import { motion } from 'motion/react'
 import './Skills.css'
 import skillsPanels from './skillsData'
+import { staggerContainer, fadeUpItem, inViewOnce } from './motionPresets'
 
 function Skills() {
   return (
-    <section id="skills" className="content-section">
-      <p className="section-label">03 / SKILLS</p>
-      <h2>STACK &amp; TOOLS</h2>
-      <p className="skills-intro">
+    <motion.section
+      id="skills"
+      className="content-section"
+      variants={staggerContainer}
+      initial="hidden"
+      whileInView="show"
+      viewport={inViewOnce}
+    >
+      <motion.p className="section-label" variants={fadeUpItem}>
+        03 / SKILLS
+      </motion.p>
+      <motion.h2 variants={fadeUpItem}>STACK &amp; TOOLS</motion.h2>
+      <motion.p className="skills-intro" variants={fadeUpItem}>
         Highlighted chips are what I use every day. Plain chips are what I am
         still learning.
-      </p>
+      </motion.p>
 
-      <div className="skills-grid">
+      <motion.div className="skills-grid" variants={staggerContainer}>
         {skillsPanels.map((panel) => (
-          <article key={panel.id} className="skills-panel">
+          <motion.article
+            key={panel.id}
+            className="skills-panel"
+            variants={fadeUpItem}
+          >
             <h3>{panel.title}</h3>
             <div className="skills-chips">
               {panel.chips.map((chip) => (
@@ -25,10 +40,10 @@ function Skills() {
                 </span>
               ))}
             </div>
-          </article>
+          </motion.article>
         ))}
-      </div>
-    </section>
+      </motion.div>
+    </motion.section>
   )
 }
 

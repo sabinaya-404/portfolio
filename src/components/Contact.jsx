@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import { useForm } from "@formspree/react";
+import { fadeUpItem, inViewOnce } from "./motionPresets";
 import "./Contact.css";
 import { FaGithub, FaInstagram, FaEnvelope, FaCheck } from "react-icons/fa";
 
@@ -50,13 +52,29 @@ function Contact() {
 
   return (
     <section id="contact" className="content-section contact-section">
-      <p className="section-label">05 / CONTACT</p>
+      <motion.p
+        className="section-label"
+        variants={fadeUpItem}
+        initial="hidden"
+        whileInView="show"
+        viewport={inViewOnce}
+      >
+        05 / CONTACT
+      </motion.p>
 
-      <h2>WANT TO YAP?</h2>
+      <motion.h2 variants={fadeUpItem} initial="hidden" whileInView="show" viewport={inViewOnce}>
+        WANT TO YAP?
+      </motion.h2>
 
-      <p className="contact-text">
+      <motion.p
+        className="contact-text"
+        variants={fadeUpItem}
+        initial="hidden"
+        whileInView="show"
+        viewport={inViewOnce}
+      >
         Got something interesting to build, break, or talk about? Say hi.
-      </p>
+      </motion.p>
 
       <form
         className="contact-form"
@@ -142,16 +160,34 @@ function Contact() {
           {state.submitting ? "SENDING..." : "SEND MESSAGE"}
         </button>
 
-        {state.succeeded && (
-          <p className="form-success" role="status">
-            Message sent. I'll get back to you soon.
-          </p>
-        )}
-        {state.errors && (
-          <p className="form-error" role="alert">
-            Couldn't send the message. Please try again.
-          </p>
-        )}
+        <AnimatePresence initial={false}>
+          {state.succeeded && (
+            <motion.p
+              key="form-success"
+              className="form-success"
+              role="status"
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 8 }}
+              transition={{ duration: 0.25, ease: "easeOut" }}
+            >
+              Message sent. I'll get back to you soon.
+            </motion.p>
+          )}
+          {state.errors && (
+            <motion.p
+              key="form-error"
+              className="form-error"
+              role="alert"
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 8 }}
+              transition={{ duration: 0.25, ease: "easeOut" }}
+            >
+              Couldn't send the message. Please try again.
+            </motion.p>
+          )}
+        </AnimatePresence>
       </form>
 
       <div className="contact-divider">

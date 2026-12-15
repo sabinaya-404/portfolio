@@ -1,3 +1,13 @@
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--pink);
+  transform-origin: left;
+  z-index: 100;
+}
 .site-header {
   position: sticky;
   top: 12px;
@@ -56,6 +66,7 @@ nav {
   background: var(--fill);
 }
 .theme-switch button {
+  position: relative;
   padding: 5px 10px;
   border: 2px solid transparent;
   background: transparent;
@@ -67,10 +78,20 @@ nav {
   cursor: pointer;
 }
 .theme-switch button.active {
-  background: var(--yellow);
   color: var(--on-accent);
-  border-color: var(--ink);
+}
+/* The active highlight is a Motion layout pill that slides between
+   buttons; the button itself stays transparent. */
+.theme-pill {
+  position: absolute;
+  inset: 0;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
   box-shadow: 2px 2px 0 var(--ink);
+}
+.theme-label {
+  position: relative;
+  z-index: 1;
 }
 .theme-switch button:focus-visible {
   outline: 3px solid var(--blue);

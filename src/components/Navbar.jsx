@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { motion, useScroll, useSpring } from 'motion/react'
 import './Navbar.css'
 
 const THEME_OPTIONS = [
@@ -8,6 +9,13 @@ const THEME_OPTIONS = [
 ]
 
 function Navbar() {
+  // scaleX is a transform, so scroll progress stays on the compositor.
+  const { scrollYProgress } = useScroll()
+  const scrollProgress = useSpring(scrollYProgress, {
+    stiffness: 120,
+    damping: 30,
+    mass: 0.3,
+  })
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('')
   const [theme, setTheme] = useState(() => {
@@ -51,6 +59,12 @@ function Navbar() {
   }, [])
 
   return (
+    <>
+      <motion.div
+        className="scroll-progress"
+        style={{ scaleX: scrollProgress }}
+        aria-hidden="true"
+      />
     <header className="site-header">
     <nav>
       <a href="/" className="nav-brand">SABINAYA</a>
@@ -94,7 +108,14 @@ function Navbar() {
               className={theme === option.value ? 'active' : ''}
               onClick={() => setTheme(option.value)}
             >
-              {option.label}
+              {theme === option.value && (
+                <motion.span
+                  className="theme-pill"
+                  layoutId="theme-pill"
+                  transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                />
+              )}
+              <span className="theme-label">{option.label}</span>
             </button>
           ))}
         </div>
@@ -110,6 +131,7 @@ function Navbar() {
       </div>
     </nav>
     </header>
+    </>
   )
 }
 

@@ -1,25 +1,40 @@
+import { motion } from 'motion/react'
 import './Lab.css'
 import labExperiments from './labData'
+import { staggerContainer, fadeUpItem, inViewOnce } from './motionPresets'
 
 function Lab() {
   return (
-    <section id="lab" className="content-section lab-section">
-      <p className="section-label">04 / LAB</p>
+    <motion.section
+      id="lab"
+      className="content-section lab-section"
+      variants={staggerContainer}
+      initial="hidden"
+      whileInView="show"
+      viewport={inViewOnce}
+    >
+      <motion.p className="section-label" variants={fadeUpItem}>
+        04 / LAB
+      </motion.p>
 
-      <p className="section-intro">
+      <motion.p className="section-intro" variants={fadeUpItem}>
         Things I break, investigate, modify, and occasionally fix. Mostly by figuring out what went wrong.
-      </p>
+      </motion.p>
 
-      <div className="lab-grid">
+      <motion.div className="lab-grid" variants={staggerContainer}>
         {labExperiments.map((lab) => (
-          <article key={lab.id} className={`lab-card ${lab.colorClass}`}>
+          <motion.article
+            key={lab.id}
+            className={`lab-card ${lab.colorClass}`}
+            variants={fadeUpItem}
+          >
             <p className="lab-number">{lab.id}</p>
             <h3>{lab.title}</h3>
             <p>{lab.description}</p>
-          </article>
+          </motion.article>
         ))}
-      </div>
-    </section>
+      </motion.div>
+    </motion.section>
   )
 }
 
