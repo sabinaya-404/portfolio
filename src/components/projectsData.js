@@ -74,6 +74,23 @@ const projects = [
     tags: ['PYTHON', 'WINDOWS', 'CLI'],
     url: 'https://github.com/sabinaya-404/TinySys',
   },
+  {
+    id: '06',
+    title: 'MOTIONART',
+    category: 'ANDROID CUSTOMIZATION',
+    status: 'RELEASED V1.0.0',
+    description:
+      'Animated music artwork for the HyperOS lock-screen media player, hooked into SystemUI at runtime. Tested on one device/ROM.',
+    details: [
+      'Swaps the static lock-screen cover for animated artwork',
+      'Downloads MP4/HLS clips and transcodes them into a looping GIF on-device',
+      'Falls back to baked zoom/pan motion, then the static cover',
+      'Keeps an encrypted artwork cache and restores stock artwork on failure',
+      'No modification to /system, can be switched off anytime',
+    ],
+    tags: ['JAVA', 'LSPOSED', 'HYPEROS', 'BINDER'],
+    url: 'https://github.com/sabinaya-404/MotionArt',
+  },
 ]
 
 export default projects
